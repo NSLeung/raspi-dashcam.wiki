@@ -11,5 +11,6 @@ I am choosing to use an existing RPi 3b+ in the front system to avoid buying a n
 4. The rear dashcam assembly shall angle the system appropriately so that the solar-powered battery pack can be trickle-charged by the sun during the day. Ideally, the assembly should also be somewhat easy to stow away temporarily between uses. If there is some way to hide the battery pack, that would also be suitable.
 
 ## Software Requirements
-1. The front dashcam shall start recording video as soon as it is powered on by the car. The front dashcam software shall stream a window to the dashcam iPhone app showing the video stream, date, and time.
-2. The rear dashcam shall 
+1. The front and rear dashcams shall start recording video as soon as it is powered on by the car. Both dashcam softwares shall stream a window each to the dashcam iPhone app showing the video stream, date, and time.
+2. [TODO after calculating estimates for storage capacity] The dashcams shall store a rotating window of 2 week's worth of footage. If the videos approach X threshold, then the oldest video record will be truncated to make space for newly captured footage. The dashcam app will report current storage capacity and relevant warnings to the user.
+3. [TODO see if this is feasible] The rear dashcam software will report battery capacity to the dashcam app to display to the user.
